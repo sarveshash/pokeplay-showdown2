@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.sqlite3
+*.session
+*.session-journal
+*.log
+bot/runtime/
+.env
+
